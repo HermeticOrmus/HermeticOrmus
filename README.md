@@ -8,53 +8,91 @@ Sacred technology under the [Gold Hat](https://github.com/HermeticOrmus/gold-hat
 
 ## Start here
 
-| Repo | Why |
-|------|-----|
-| [gold-hat-manifesto](https://github.com/HermeticOrmus/gold-hat-manifesto) | The one question every tool should answer |
-| [LibreUIUX-Claude-Code](https://github.com/HermeticOrmus/LibreUIUX-Claude-Code) | Flagship UI/UX system for Claude Code, v2.0.0: 71 plugins, 93 agents, 74 skills |
-| [claude-code-game-development](https://github.com/HermeticOrmus/claude-code-game-development) | Game dev for Claude Code, v2.0.0: 22 game plugins plus an 81-page manual |
-| [grok-build-reality-os](https://github.com/HermeticOrmus/grok-build-reality-os) | Grok Build doctrine + starter kit (Liquid Gold) |
-| [invoice-forge](https://github.com/HermeticOrmus/invoice-forge) | Self-hosted invoice editor — FastAPI, no SaaS lock-in |
+Four plugin packs for Claude Code. Each one is a plugin marketplace: run its two lines inside Claude Code.
 
-## Libre suite (Claude Code)
+### [LibreUIUX-Claude-Code](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code) ![Stars](https://img.shields.io/github/stars/Ormus-Solutions/LibreUIUX-Claude-Code?style=flat-square&color=aa8142)
 
-Domain plugin packs: [UI/UX](https://github.com/HermeticOrmus/LibreUIUX-Claude-Code) · [Embed](https://github.com/HermeticOrmus/LibreEmbed-Claude-Code) · [GEO](https://github.com/HermeticOrmus/LibreGEO-Claude-Code) · [SecOps](https://github.com/HermeticOrmus/LibreSecOps-Claude-Code) · [FinTech](https://github.com/HermeticOrmus/LibreFinTech-Claude-Code) · [DevOps](https://github.com/HermeticOrmus/LibreDevOps-Claude-Code) · [MLOps](https://github.com/HermeticOrmus/LibreMLOps-Claude-Code) · [Mobile](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code) · [Arch](https://github.com/HermeticOrmus/LibreArch-Claude-Code) · [Copy](https://github.com/HermeticOrmus/LibreCopy-Claude-Code) · [SessionFlow](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code) · [WhatsApp](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code) · [GameDev](https://github.com/HermeticOrmus/claude-code-game-development)
-
-Every pack is a Claude Code plugin marketplace. Install from inside Claude Code:
+Flagship UI/UX system for Claude Code: 71 plugins in one marketplace, with design mastery, archetypal design, accessibility and frontend workflows.
 
 ```
-/plugin marketplace add HermeticOrmus/LibreEmbed-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install design-mastery@libreuiux
+```
+
+### [claude-code-game-development](https://github.com/HermeticOrmus/claude-code-game-development) ![Stars](https://img.shields.io/github/stars/HermeticOrmus/claude-code-game-development?style=flat-square&color=aa8142)
+
+Game dev for Claude Code: 87 plugins, 22 of them for games (Godot, Unity, Unreal, shaders, multiplayer, audio), plus a game dev manual.
+
+```
+/plugin marketplace add HermeticOrmus/claude-code-game-development
+/plugin install godot-development@claude-code-game-development
+```
+
+### [LibreEmbed-Claude-Code](https://github.com/Ormus-Solutions/LibreEmbed-Claude-Code) ![Stars](https://img.shields.io/github/stars/Ormus-Solutions/LibreEmbed-Claude-Code?style=flat-square&color=aa8142)
+
+Embedded systems, firmware and IoT: 15 plugins (RTOS patterns, ARM Cortex-M, bootloaders, communication buses) and an optional safety hooks plugin.
+
+```
+/plugin marketplace add Ormus-Solutions/LibreEmbed-Claude-Code
 /plugin install rtos-patterns@libre-embed
 ```
 
-Using one of these? [Open a feedback issue](https://github.com/HermeticOrmus/LibreUIUX-Claude-Code/issues/new?template=feedback.yml) on its repo: what worked, what is missing. Every piece of feedback gets an answer.
+### [design-mastery-claude-code](https://github.com/HermeticOrmus/design-mastery-claude-code) ![Stars](https://img.shields.io/github/stars/HermeticOrmus/design-mastery-claude-code?style=flat-square&color=aa8142)
 
-## Self-hosted tools
+One plugin that teaches design from Saul Bass, Massimo Vignelli, Dieter Rams and Paula Scher, with commands for brand building and design evaluation.
+
+```
+/plugin marketplace add HermeticOrmus/design-mastery-claude-code
+/plugin install design-mastery@design-mastery
+```
+
+## Libre suite (Claude Code)
+
+Domain plugin packs: [UI/UX](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code) · [Embed](https://github.com/Ormus-Solutions/LibreEmbed-Claude-Code) · [GEO](https://github.com/Ormus-Solutions/LibreGEO-Claude-Code) · [SecOps](https://github.com/Ormus-Solutions/LibreSecOps-Claude-Code) · [FinTech](https://github.com/Ormus-Solutions/LibreFinTech-Claude-Code) · [DevOps](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code) · [MLOps](https://github.com/Ormus-Solutions/LibreMLOps-Claude-Code) · [Mobile](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code) · [Arch](https://github.com/Ormus-Solutions/LibreArch-Claude-Code) · [Copy](https://github.com/Ormus-Solutions/LibreCopy-Claude-Code) · [SessionFlow](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code) · [WhatsApp](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code) · [GameDev](https://github.com/HermeticOrmus/claude-code-game-development)
+
+Every pack is a Claude Code plugin marketplace. Add it the same way as the four above; the plugin names are in its `.claude-plugin/marketplace.json`.
+
+Using one of these? [Open a feedback issue](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code/issues/new?template=feedback.yml) on its repo: what worked, what is missing. Every piece of feedback gets an answer.
+
+## Desktop and self-hosted tools
 
 | Tool | Description |
 |------|-------------|
 | [invoice-forge](https://github.com/HermeticOrmus/invoice-forge) | Invoice editor (JSON-backed, Playwright PDF) |
-| [ormus-voice](https://github.com/HermeticOrmus/ormus-voice) | Voice paste for Linux terminals (PTY inject) |
-| [ormus-recorder](https://github.com/HermeticOrmus/ormus-recorder) | Voice recorder PWA + local Whisper |
-| [ormus-explore](https://github.com/HermeticOrmus/ormus-explore) | Token-cheap AST code search |
-| [ormus-links](https://github.com/HermeticOrmus/ormus-links) | Link intelligence PWA |
+| [ormus-voice](https://github.com/Ormus-Solutions/ormus-voice) | Voice paste for Linux terminals (PTY inject) |
+| [ormus-recorder](https://github.com/Ormus-Solutions/ormus-recorder) | Voice recorder PWA + local Whisper |
+| [ormus-explore](https://github.com/Ormus-Solutions/ormus-explore) | Token-cheap AST code search |
+| [ormus-links](https://github.com/Ormus-Solutions/ormus-links) | Link intelligence PWA |
+| [omalogimouse](https://github.com/Ormus-Solutions/omalogimouse) | Logitech MX Master controls for the Omarchy bar |
+| [mercurio](https://github.com/Ormus-Solutions/mercurio) | Android console for driving AI coding agents on your own machines over SSH |
+| [hypr-gamepad](https://github.com/HermeticOrmus/hypr-gamepad) | Drive Hyprland with any gamepad |
+| [voice-flow](https://github.com/HermeticOrmus/voice-flow) | Voice dictation for Linux Wayland with a local whisper |
 
 
 ## Grok Libre suite
 
 Grok Build ports of the Libre domain packs (v0 scaffolds under Liquid Gold / Gold Hat):
 
-[UIUX](https://github.com/HermeticOrmus/LibreUIUX-Grok-Build) · [SessionFlow](https://github.com/HermeticOrmus/LibreSessionFlow-Grok-Build) · [GEO](https://github.com/HermeticOrmus/LibreGEO-Grok-Build) · [DevOps](https://github.com/HermeticOrmus/LibreDevOps-Grok-Build) · [SecOps](https://github.com/HermeticOrmus/LibreSecOps-Grok-Build) · [Embed](https://github.com/HermeticOrmus/LibreEmbed-Grok-Build) · [GameDev](https://github.com/HermeticOrmus/LibreGameDev-Grok-Build) · [Copy](https://github.com/HermeticOrmus/LibreCopy-Grok-Build) · [Arch](https://github.com/HermeticOrmus/LibreArch-Grok-Build) · [MLOps](https://github.com/HermeticOrmus/LibreMLOps-Grok-Build) · [Mobile](https://github.com/HermeticOrmus/LibreMobileDev-Grok-Build) · [FinTech](https://github.com/HermeticOrmus/LibreFinTech-Grok-Build) · [WhatsApp](https://github.com/HermeticOrmus/LibreWhatsApp-Grok-Build)
+[UIUX](https://github.com/Ormus-Solutions/LibreUIUX-Grok-Build) · [SessionFlow](https://github.com/Ormus-Solutions/LibreSessionFlow-Grok-Build) · [GEO](https://github.com/Ormus-Solutions/LibreGEO-Grok-Build) · [DevOps](https://github.com/Ormus-Solutions/LibreDevOps-Grok-Build) · [SecOps](https://github.com/Ormus-Solutions/LibreSecOps-Grok-Build) · [Embed](https://github.com/Ormus-Solutions/LibreEmbed-Grok-Build) · [GameDev](https://github.com/Ormus-Solutions/LibreGameDev-Grok-Build) · [Copy](https://github.com/Ormus-Solutions/LibreCopy-Grok-Build) · [Arch](https://github.com/Ormus-Solutions/LibreArch-Grok-Build) · [MLOps](https://github.com/Ormus-Solutions/LibreMLOps-Grok-Build) · [Mobile](https://github.com/Ormus-Solutions/LibreMobileDev-Grok-Build) · [FinTech](https://github.com/Ormus-Solutions/LibreFinTech-Grok-Build) · [WhatsApp](https://github.com/Ormus-Solutions/LibreWhatsApp-Grok-Build)
 
-Doctrine hub: [grok-build-reality-os](https://github.com/HermeticOrmus/grok-build-reality-os) · Jev: [ormus-jev](https://github.com/HermeticOrmus/ormus-jev) · Systems: [ormus.solutions/systems](https://ormus.solutions/systems)
+Doctrine hub: [grok-build-reality-os](https://github.com/HermeticOrmus/grok-build-reality-os) · Jev: [ormus-jev](https://github.com/Ormus-Solutions/ormus-jev) · Systems: [ormus.solutions/systems](https://ormus.solutions/systems)
 
 ## Grok Build lane
 
 [grok-build-reality-os](https://github.com/HermeticOrmus/grok-build-reality-os) · [grok-skills](https://github.com/HermeticOrmus/grok-skills) · [grok-build-skills](https://github.com/HermeticOrmus/grok-build-skills) · [claude-exorcist](https://github.com/HermeticOrmus/claude-exorcist)
 
-## Skills mini-repos
+## Skills
 
-Drop-in `CLAUDE.md` packs: [commit-standard](https://github.com/HermeticOrmus/commit-standard-skills) · [python-conventions](https://github.com/HermeticOrmus/python-conventions-skills) · [linux-sysadmin](https://github.com/HermeticOrmus/linux-sysadmin-skills) · [osint](https://github.com/HermeticOrmus/osint-skills) · [opus-magnum](https://github.com/HermeticOrmus/opus-magnum) · more under the org
+Skill bundles for Claude Code. Clone one and copy its skills into `~/.claude/skills/`:
+
+```
+git clone https://github.com/HermeticOrmus/linux-sysadmin-skills.git
+cp -r linux-sysadmin-skills/skills/sysadmin-* ~/.claude/skills/
+```
+
+[linux-sysadmin-skills](https://github.com/HermeticOrmus/linux-sysadmin-skills) (security, performance, diagnostics, monitoring, maintenance) · [learning-skills](https://github.com/HermeticOrmus/learning-skills) (roadmaps, explanations, practice drills, cheatsheets, comparisons)
+
+Drop-in `CLAUDE.md` packs: [commit-standard](https://github.com/HermeticOrmus/commit-standard-skills) · [python-conventions](https://github.com/HermeticOrmus/python-conventions-skills) · [osint](https://github.com/HermeticOrmus/osint-skills) · [opus-magnum](https://github.com/HermeticOrmus/opus-magnum) · [all skills repos](https://github.com/HermeticOrmus?tab=repositories&q=-skills)
 
 ---
 
