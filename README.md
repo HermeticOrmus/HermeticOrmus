@@ -12,7 +12,7 @@ Four plugin packs for Claude Code. Each one is a plugin marketplace: run its two
 
 ### [LibreUIUX-Claude-Code](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code) ![Stars](https://img.shields.io/github/stars/Ormus-Solutions/LibreUIUX-Claude-Code?style=flat-square&color=aa8142)
 
-Flagship UI/UX system for Claude Code: 71 plugins in one marketplace, with design mastery, archetypal design, accessibility and frontend workflows.
+Flagship UI/UX system for Claude Code: 72 plugins in one marketplace, with design mastery, archetypal design, accessibility and frontend workflows.
 
 ```
 /plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
@@ -21,7 +21,7 @@ Flagship UI/UX system for Claude Code: 71 plugins in one marketplace, with desig
 
 ### [claude-code-game-development](https://github.com/HermeticOrmus/claude-code-game-development) ![Stars](https://img.shields.io/github/stars/HermeticOrmus/claude-code-game-development?style=flat-square&color=aa8142)
 
-Game dev for Claude Code: 87 plugins, 22 of them for games (Godot, Unity, Unreal, shaders, multiplayer, audio), plus a game dev manual.
+Game dev for Claude Code: 88 plugins, 23 of them for games (Godot, Unity, Unreal, shaders, multiplayer, audio), plus a game dev manual.
 
 ```
 /plugin marketplace add HermeticOrmus/claude-code-game-development
@@ -30,7 +30,7 @@ Game dev for Claude Code: 87 plugins, 22 of them for games (Godot, Unity, Unreal
 
 ### [LibreEmbed-Claude-Code](https://github.com/Ormus-Solutions/LibreEmbed-Claude-Code) ![Stars](https://img.shields.io/github/stars/Ormus-Solutions/LibreEmbed-Claude-Code?style=flat-square&color=aa8142)
 
-Embedded systems, firmware and IoT: 15 plugins (RTOS patterns, ARM Cortex-M, bootloaders, communication buses) and an optional safety hooks plugin.
+Embedded systems, firmware and IoT: 16 plugins, 15 for embedded domains (RTOS patterns, ARM Cortex-M, bootloaders, communication buses) and an optional safety hooks plugin.
 
 ```
 /plugin marketplace add Ormus-Solutions/LibreEmbed-Claude-Code
@@ -68,6 +68,15 @@ Using one of these? [Open a feedback issue](https://github.com/Ormus-Solutions/L
 | [hypr-gamepad](https://github.com/HermeticOrmus/hypr-gamepad) | Drive Hyprland with any gamepad |
 | [voice-flow](https://github.com/HermeticOrmus/voice-flow) | Voice dictation for Linux Wayland with a local whisper |
 
+## New tools
+
+| Tool | Description |
+|------|-------------|
+| [claude-kit-audit](https://github.com/Ormus-Solutions/claude-kit-audit) | Shows what each skill, command and agent of a Claude Code set-up adds to every session, and which hooks, plugins and MCP servers are failing, slow or unused |
+| [ward](https://github.com/Ormus-Solutions/ward) | Turns incoming security alerts into cases: which signals belong together, who acknowledged, what evidence changed |
+| [fix-replay](https://github.com/Ormus-Solutions/fix-replay) | Runs the tests of each fix commit of a Python repo against the commit's parent, where they must fail, and against the fix, where they must pass |
+| [claude-loops](https://github.com/Ormus-Solutions/claude-loops) | A small bash library for running Claude Code from cron, with a gate in front of each run and a ledger behind it |
+
 
 ## Grok Libre suite
 
@@ -83,14 +92,14 @@ Doctrine hub: [grok-build-reality-os](https://github.com/HermeticOrmus/grok-buil
 
 ## Skills
 
-Skill bundles for Claude Code. Clone one and copy its skills into `~/.claude/skills/`:
+Skill bundles for Claude Code. One marketplace, [ormus-skills](https://github.com/HermeticOrmus/ormus-skills), lists 39 skills plugins, each in its own repo. Add it once from a terminal, then install any plugin by name:
 
 ```
-git clone https://github.com/HermeticOrmus/linux-sysadmin-skills.git
-cp -r linux-sysadmin-skills/skills/sysadmin-* ~/.claude/skills/
+claude plugin marketplace add HermeticOrmus/ormus-skills
+claude plugin install tdd@ormus-skills
 ```
 
-[linux-sysadmin-skills](https://github.com/HermeticOrmus/linux-sysadmin-skills) (security, performance, diagnostics, monitoring, maintenance) · [learning-skills](https://github.com/HermeticOrmus/learning-skills) (roadmaps, explanations, practice drills, cheatsheets, comparisons)
+[linux-sysadmin-skills](https://github.com/HermeticOrmus/linux-sysadmin-skills) (security, performance, diagnostics, monitoring, maintenance) · [learning-skills](https://github.com/HermeticOrmus/learning-skills) (roadmaps, explanations, practice drills, cheatsheets, comparisons) install the same way, under their repo names.
 
 Drop-in `CLAUDE.md` packs: [commit-standard](https://github.com/HermeticOrmus/commit-standard-skills) · [python-conventions](https://github.com/HermeticOrmus/python-conventions-skills) · [osint](https://github.com/HermeticOrmus/osint-skills) · [opus-magnum](https://github.com/HermeticOrmus/opus-magnum) · [all skills repos](https://github.com/HermeticOrmus?tab=repositories&q=-skills)
 
