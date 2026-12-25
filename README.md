@@ -76,6 +76,7 @@ Using one of these? [Open a feedback issue](https://github.com/Ormus-Solutions/L
 | [ward](https://github.com/Ormus-Solutions/ward) | Turns incoming security alerts into cases: which signals belong together, who acknowledged, what evidence changed |
 | [fix-replay](https://github.com/Ormus-Solutions/fix-replay) | Runs the tests of each fix commit of a Python repo against the commit's parent, where they must fail, and against the fix, where they must pass |
 | [claude-loops](https://github.com/Ormus-Solutions/claude-loops) | A small bash library for running Claude Code from cron, with a gate in front of each run and a ledger behind it |
+| [leak-gate](https://github.com/Ormus-Solutions/leak-gate) | Alerts when a client name, a codename or an internal hostname from your own list lands in a git commit, and reports the place, never the term |
 
 
 ## Grok Libre suite
